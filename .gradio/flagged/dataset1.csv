@@ -1,0 +1,2 @@
+Gender,Age,Address,Family Size,Parent Status,Mother's Edu,Father's Edu,Mother's Job,Father's Job,Relationship,Smoker,Tuition Fee,Time with Friends,SSC Result (GPA),output,timestamp
+M,20,Urban,GT3,Together,3,3,At_home,Business,No,Yes,6000,2,5,Predicted HSC Result: 4.60,2026-01-16 15:47:34.791328
